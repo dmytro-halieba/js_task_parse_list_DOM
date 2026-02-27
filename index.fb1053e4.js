@@ -1,0 +1,2 @@
+function t(t){return parseInt(t.slice(1).split(",").join(""))}for(var e,a=((e=function(){for(var t=document.getElementsByTagName("li"),e=[],a=0;a<t.length;a++)e.push(t.item(a));return e}()).sort(function(e,a){var r=t(e.attributes["data-salary"].value);return t(a.attributes["data-salary"].value)-r}),e),r=0;r<a.length;r++)document.getElementsByTagName("li")[r].outerHTML=a[r].outerHTML;
+//# sourceMappingURL=index.fb1053e4.js.map
